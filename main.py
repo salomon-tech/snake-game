@@ -10,7 +10,7 @@ clock = pygame.time.Clock()
 
 snake = [(200, 200)]
 snake_dir = (0, 0)
-food_snake = pygame.rect(random.randrange(0, 380, 20), random.randrange(0, 380, 20), 28, 20)
+food_snake = pygame.rect(random.randrange(0, 380, 20), random.randrange(0, 380, 20), 20, 20)
 score = 0
 font = pygame.font.Font(None, 36)
 
