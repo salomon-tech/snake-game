@@ -54,4 +54,6 @@ while running_game:
     pygame.draw.rect(window, (0, 255, 0), (position[0], position[1], 20, 20))
     pygame.draw.rect(window, (255, 0, 0), food_snake)
     score_text = font.render(f"Score: {score} ", True, (255, 255, 255))
-    
+    window.blit(score_text, (10, 10))
+    pygame.display.flip()
+    clock.tick(15)
